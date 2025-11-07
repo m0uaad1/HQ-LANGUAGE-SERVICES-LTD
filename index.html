@@ -1,67 +1,405 @@
-
 <!DOCTYPE html>
-<html lang="en">
+<html lang="el">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CAP Garland, LLC</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      margin: 0;
-      padding: 0;
-      background-color: #f0f0f0;
-      color: #333;
-    }
-    header {
-      background-color: #003366;
-      color: white;
-      padding: 30px 20px;
-      text-align: center;
-    }
-    section {
-      max-width: 800px;
-      margin: 40px auto;
-      padding: 0 20px;
-    }
-    h1, h2 {
-      color: #003366;
-    }
-    .contact {
-      background: #fff;
-      padding: 20px;
-      border-left: 5px solid #003366;
-      margin-top: 30px;
-    }
-    footer {
-      background-color: #003366;
-      color: white;
-      text-align: center;
-      padding: 15px;
-      margin-top: 50px;
-    }
-  </style>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>HQ LANGUAGE SERVICES LTD — Επαγγελματικές Γλωσσικές Υπηρεσίες • Λεμεσός</title>
+
+<meta name="description" content="HQ LANGUAGE SERVICES LTD στη Λεμεσό, Κύπρο — Μεταφράσεις, διερμηνεία, επιμέλεια κειμένων, εταιρική ορολογία και πολυγλωσσική υποστήριξη για επιχειρήσεις και ιδιώτες." />
+<meta name="robots" content="index,follow" />
+
+<meta property="og:title" content="HQ LANGUAGE SERVICES LTD — Γλωσσικές Υπηρεσίες Υψηλής Ποιότητας" />
+<meta property="og:description" content="Εξειδικευμένες μεταφράσεις, διερμηνεία και γλωσσικές λύσεις σε ελληνικά, αγγλικά και διεθνείς γλώσσες." />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="https://cdn.qazaqstan.tv/old/articles/5/article_54839.jpg?w=1200&h=630&format=jpg&resize=aspectfill&g=center" />
+<meta property="og:locale" content="el_CY" />
+
+<link rel="icon" href="https://i.pinimg.com/originals/df/fe/bc/dffebc62ae4fbc83def66e987aad07e4.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --primary:#1d4ed8;   /* μπλε εμπιστοσύνης */
+    --accent:#22c55e;    /* πράσινο καθαρότητας */
+    --ink:#020817;       /* σκούρο */
+    --bg:#f5f5fb;        /* απαλό */
+    --white:#ffffff;
+    --text:#111827;
+    --muted:#6b7280;
+    --border:#e5e7eb;
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    background:var(--bg);
+    color:var(--text);
+  }
+  a{color:var(--primary);text-decoration:none;}
+  a:hover{opacity:.9;}
+
+  /* HEADER */
+  header{
+    background:linear-gradient(135deg,var(--ink),#0f172a,var(--primary));
+    color:#eff6ff;
+    padding:24px 16px 18px;
+    border-bottom:4px solid var(--accent);
+  }
+  .wrap{
+    max-width:1120px;
+    margin:0 auto;
+    padding:0 14px;
+  }
+  .brand{
+    display:flex;
+    align-items:center;
+    gap:14px;
+  }
+  .brand img{
+    width:56px;
+    height:56px;
+    border-radius:14px;
+    border:2px solid var(--accent);
+    object-fit:cover;
+    background:#020817;
+  }
+  .brand h1{
+    margin:0;
+    font-size:1.9rem;
+    letter-spacing:.08em;
+    text-transform:uppercase;
+  }
+  .tagline{
+    margin:4px 0 0;
+    font-size:.95rem;
+    color:#bbf7d0;
+  }
+
+  /* NAV */
+  nav{
+    background:#020817;
+  }
+  .navwrap{
+    max-width:1120px;
+    margin:0 auto;
+    padding:8px 14px;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:12px;
+  }
+  nav a{
+    padding:7px 14px;
+    border-radius:999px;
+    font-weight:600;
+    font-size:.9rem;
+    color:#e5e7eb;
+    border:1px solid transparent;
+  }
+  nav a:hover{
+    border-color:var(--accent);
+    background:rgba(34,197,94,0.06);
+  }
+
+  /* HERO */
+  .hero{
+    max-width:1120px;
+    margin:26px auto 20px;
+    padding:0 14px;
+    display:grid;
+    grid-template-columns:1.05fr .95fr;
+    gap:22px;
+    align-items:center;
+  }
+  .hero img{
+    width:100%;
+    border-radius:18px;
+    border:4px solid var(--border);
+    object-fit:cover;
+    background:#000;
+  }
+  .panel{
+    background:var(--white);
+    border-radius:16px;
+    padding:18px 18px 16px;
+    border:1px solid var(--border);
+  }
+  .panel h2{
+    margin:0 0 8px;
+    color:var(--ink);
+    font-size:1.6rem;
+  }
+  .panel p{
+    margin:0 0 10px;
+    font-size:.96rem;
+  }
+  .tags{
+    display:flex;
+    flex-wrap:wrap;
+    gap:6px;
+    margin-bottom:10px;
+  }
+  .pill{
+    padding:5px 11px;
+    border-radius:999px;
+    border:1px solid #bfdbfe;
+    font-size:.78rem;
+    background:#eff6ff;
+    color:#1d4ed8;
+  }
+  .cta{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-top:4px;
+  }
+  .btn{
+    padding:9px 16px;
+    border-radius:999px;
+    font-weight:700;
+    font-size:.9rem;
+    display:inline-flex;
+    align-items:center;
+    gap:7px;
+    border:none;
+    cursor:pointer;
+    background:var(--primary);
+    color:#eff6ff;
+  }
+  .btn.secondary{
+    background:var(--white);
+    color:var(--primary);
+    border:1px solid var(--primary);
+  }
+
+  /* SECTIONS */
+  .section{
+    max-width:1120px;
+    margin:18px auto;
+    padding:18px 18px 16px;
+    border-radius:16px;
+    background:var(--white);
+    box-shadow:0 4px 14px rgba(15,23,42,.04);
+  }
+  .section h2{
+    margin:0 0 8px;
+    font-size:1.32rem;
+    color:var(--ink);
+  }
+  .section p{
+    margin:4px 0 8px;
+    font-size:.94rem;
+  }
+  .muted{color:var(--muted);}
+
+  .grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:12px;
+    margin-top:6px;
+  }
+  .card{
+    padding:10px 10px 9px;
+    border-radius:12px;
+    border:1px solid var(--border);
+    background:#f9fafb;
+  }
+  .card h3{
+    margin:0 0 4px;
+    font-size:1rem;
+    color:var(--primary);
+  }
+  .card p{
+    margin:0;
+    font-size:.84rem;
+    color:var(--muted);
+  }
+
+  .gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:10px;
+    margin-top:6px;
+  }
+  .gallery img{
+    width:100%;
+    border-radius:12px;
+    border:2px solid var(--border);
+    object-fit:cover;
+    aspect-ratio:4/3;
+    background:#000;
+  }
+
+  .contact-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:12px;
+    margin-top:4px;
+  }
+
+  footer{
+    margin-top:26px;
+    padding:16px 10px;
+    text-align:center;
+    font-size:.8rem;
+    background:#020817;
+    color:#9ca3af;
+    border-top:3px solid var(--accent);
+  }
+
+  @media(max-width:840px){
+    .hero{grid-template-columns:1fr;}
+  }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"ProfessionalService",
+  "name":"HQ LANGUAGE SERVICES LTD",
+  "email":"contact@bisverty.shop",
+  "telephone":"+357-96407387",
+  "url":"https://example.com",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"28 Οκτωβρίου, 367, 3107",
+    "addressLocality":"Λεμεσός",
+    "addressCountry":"CY"
+  },
+  "image":[
+    "https://cdn.qazaqstan.tv/old/articles/5/article_54839.jpg?w=1200&h=630&format=jpg&resize=aspectfill&g=center",
+    "https://i.pinimg.com/originals/df/fe/bc/dffebc62ae4fbc83def66e987aad07e4.png",
+    "https://ewonta.ru/modules/psstoreblog/views/img/covers/66.jpg"
+  ],
+  "description":"Γλωσσικές υπηρεσίες: μεταφράσεις, διερμηνεία, επιμέλεια, τοπικοποίηση και εταιρική ορολογία."
+}
+</script>
 </head>
 <body>
-  <header>
-    <h1>CAP Garland, LLC</h1>
-    <p>Private Investment Fund</p>
-  </header>
 
-  <section>
-    <h2>About Us</h2>
-    <p>CAP Garland, LLC is a Washington-based private investment fund focused on delivering value through diversified investment strategies.</p>
+<header>
+  <div class="wrap">
+    <a href="#top" class="brand">
+      <img src="https://i.pinimg.com/originals/df/fe/bc/dffebc62ae4fbc83def66e987aad07e4.png" alt="HQ Language Services logo">
+      <div>
+        <h1>HQ LANGUAGE SERVICES LTD</h1>
+        <p class="tagline">Επαγγελματικές Γλωσσικές Λύσεις • Λεμεσός, Κύπρος</p>
+      </div>
+    </a>
+  </div>
+</header>
 
-    <h2>Contact</h2>
-    <div class="contact">
-      <p><strong>Address:</strong> 915 W 2nd Ave, Spokane, WA 99201</p>
-      <p><strong>Email:</strong> <a href="mailto:ryanberg@capgarland.shop">ryanberg@capgarland.shop</a></p>
-      <p><strong>Phone:</strong> (509) 822-3850</p>
+<nav>
+  <div class="navwrap">
+    <a href="#about">Σχετικά</a>
+    <a href="#services">Υπηρεσίες</a>
+    <a href="#languages">Γλώσσες</a>
+    <a href="#gallery">Εικόνες</a>
+    <a href="#contact">Επικοινωνία</a>
+  </div>
+</nav>
+
+<section class="hero" id="top">
+  <img src="https://cdn.qazaqstan.tv/old/articles/5/article_54839.jpg?w=1200&h=630&format=jpg&resize=aspectfill&g=center" alt="Παγκόσμιες γλώσσες και επικοινωνία">
+  <div class="panel">
+    <h2>Γλώσσα που ενώνει αγορές & ανθρώπους.</h2>
+    <p>Η HQ LANGUAGE SERVICES LTD προσφέρει στοχευμένες μεταφράσεις, διερμηνεία και γλωσσική υποστήριξη για εταιρείες και ιδιώτες που δραστηριοποιούνται σε Κύπρο, Ευρώπη και διεθνώς.</p>
+    <div class="tags">
+      <span class="pill">📄 Πιστοποιημένες Μεταφράσεις</span>
+      <span class="pill">🎧 Διερμηνεία</span>
+      <span class="pill">🌐 Τοπικοποίηση Ιστοσελίδων</span>
+      <span class="pill">✍️ Επιμέλεια & Ορολογία</span>
     </div>
-  </section>
+    <div class="cta">
+      <a class="btn" href="tel:+35796407387">📞 Κλήση: +357 96407387</a>
+      <a class="btn secondary" href="mailto:contact@bisverty.shop?subject=Αίτημα%20γλωσσικών%20υπηρεσιών">✉️ Email: contact@bisverty.shop</a>
+    </div>
+  </div>
+</section>
 
-  <footer>
-    &copy; 2025 CAP Garland, LLC. All rights reserved.
-  </footer>
+<section id="about" class="section">
+  <h2>Σχετικά με την HQ LANGUAGE SERVICES LTD</h2>
+  <p><strong>HQ LANGUAGE SERVICES LTD</strong> είναι πάροχος γλωσσικών υπηρεσιών με βάση τη Λεμεσό, εξειδικευμένος σε απαιτητικά νομικά, επιχειρηματικά, τεχνικά και marketing κείμενα.</p>
+  <p class="muted">Στόχος μας είναι η ακριβής απόδοση νοήματος, ο επαγγελματικός τόνος και η προστασία της εταιρικής σας εικόνας σε κάθε γλώσσα.</p>
+</section>
+
+<section id="services" class="section">
+  <h2>Υπηρεσίες</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Μεταφράσεις</h3>
+      <p>Εξειδικευμένες μεταφράσεις εγγράφων, συμβάσεων, παρουσιάσεων και ιστοσελίδων.</p>
+    </div>
+    <div class="card">
+      <h3>Διερμηνεία</h3>
+      <p>Συνεδριακή, διαδοχική & online διερμηνεία για meetings και events.</p>
+    </div>
+    <div class="card">
+      <h3>Επιμέλεια & Διόρθωση</h3>
+      <p>Γλωσσικός και τυπογραφικός έλεγχος για άψογη επαγγελματική εικόνα.</p>
+    </div>
+    <div class="card">
+      <h3>Τοπικοποίηση & Ορολογία</h3>
+      <p>Προσαρμογή περιεχομένου σε αγορές-στόχους με σωστή ορολογία & ύφος.</p>
+    </div>
+  </div>
+</section>
+
+<section id="languages" class="section">
+  <h2>Γλώσσες & Τομείς</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Γλώσσες</h3>
+      <p>Ελληνικά, Αγγλικά, Ρωσικά και συνεργαζόμενα δίκτυα για επιπλέον γλώσσες κατόπιν αιτήματος.</p>
+    </div>
+    <div class="card">
+      <h3>Επιχειρηματικά & Νομικά</h3>
+      <p>Συμβάσεις, εταιρικά έγγραφα, reports, MOU, πολιτικές & κανονισμοί.</p>
+    </div>
+    <div class="card">
+      <h3>Τεχνικά & IT</h3>
+      <p>Manuals, software UI, τεχνικές προδιαγραφές & τεχνολογικό περιεχόμενο.</p>
+    </div>
+    <div class="card">
+      <h3>Marketing & Digital</h3>
+      <p>Ιστοσελίδες, καμπάνιες, social media κείμενα με τοπικά προσαρμοσμένο ύφος.</p>
+    </div>
+  </div>
+</section>
+
+<section id="gallery" class="section">
+  <h2>Εικόνες</h2>
+  <div class="gallery">
+    <img src="https://cdn.qazaqstan.tv/old/articles/5/article_54839.jpg?w=1200&h=630&format=jpg&resize=aspectfill&g=center" alt="Παγκόσμιος χάρτης γλωσσών">
+    <img src="https://ewonta.ru/modules/psstoreblog/views/img/covers/66.jpg" alt="Εννοιολογική εικόνα γλωσσικών υπηρεσιών">
+    <img src="https://i.pinimg.com/originals/df/fe/bc/dffebc62ae4fbc83def66e987aad07e4.png" alt="Λογότυπο HQ Language Services">
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <h2>Επικοινωνία</h2>
+  <div class="contact-grid">
+    <div>
+      <p>📧 <strong>Email:</strong> <a href="mailto:contact@bisverty.shop">contact@bisverty.shop</a></p>
+      <p>📞 <strong>Τηλέφωνο:</strong> <a href="tel:+35796407387">+357 96407387</a></p>
+      <p>📍 <strong>Διεύθυνση:</strong> 28 Οκτωβρίου 367, 3107, Λεμεσός, Κύπρος</p>
+    </div>
+    <div>
+      <p class="muted">
+        Στείλτε μας το είδος κειμένου, γλώσσες, προθεσμία και τυχόν ειδικές απαιτήσεις
+        για να σας απαντήσουμε με εξατομικευμένη προσφορά.
+      </p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2025 HQ LANGUAGE SERVICES LTD — Γλωσσικές Υπηρεσίες Υψηλής Ποιότητας, Λεμεσός, Κύπρος.</p>
+</footer>
+
 </body>
 </html>
